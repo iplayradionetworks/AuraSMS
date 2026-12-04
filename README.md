@@ -22,7 +22,7 @@ Everything needed for everyday texting is free and stays free:
 - Full English + Greek interface
 - Export conversations, and plain backups you own
 
-## AuraSMS Pro
+## AuraSMS Pro — 4.99 One time 
 
 The deep stuff — no subscription, no account, your key works offline:
 
