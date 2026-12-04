@@ -1,4 +1,4 @@
-![AuraSMS](resources/banner.png)
+![AuraSMS](banner.png)
 
 # AuraSMS
 
