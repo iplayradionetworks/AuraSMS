@@ -7,7 +7,6 @@ A personal SMS app for Android — I got tired of the stock messengers, so I bui
 AuraSMS works as your normal default SMS/MMS app: messages go over your carrier like always and everything stays on the phone. On top of that you get the customization and privacy options most stock apps don't have.
 
 <!-- ## Screenshots -->
-<!-- drop 4-6 phone screenshots next to this line (I'll wire the gallery) -->
 
 ## Free — for everyone, forever
 
@@ -23,7 +22,7 @@ Everything needed for everyday texting is free and stays free:
 - Full English + Greek interface
 - Export conversations, and plain backups you own
 
-## AuraSMS Pro — $4.99, one time
+## AuraSMS Pro
 
 The deep stuff — no subscription, no account, your key works offline:
 
