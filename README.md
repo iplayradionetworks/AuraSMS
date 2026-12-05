@@ -6,7 +6,18 @@ A personal SMS app for Android — I got tired of the stock messengers, so I bui
 
 AuraSMS works as your normal default SMS/MMS app: messages go over your carrier like always and everything stays on the phone. On top of that you get the customization and privacy options most stock apps don't have.
 
-<!-- ## Screenshots -->
+## Screenshots
+
+Straight from the phone — Greek locale, dark theme, the bundled wallpapers & bubbles as they actually render (tap any thumbnail for the full-size image):
+
+| | | | |
+|---|---|---|---|
+| [<img src="Screenshots/Screenshot_20261205_224841_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_224841_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_224922_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_224922_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_224941_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_224941_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_224956_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_224956_AuraSMS.jpg) |
+| [<img src="Screenshots/Screenshot_20261205_225008_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225008_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225039_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225039_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225054_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225054_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225107_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225107_AuraSMS.jpg) |
+| [<img src="Screenshots/Screenshot_20261205_225128_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225128_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225152_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225152_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225211_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225211_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225225_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225225_AuraSMS.jpg) |
+| [<img src="Screenshots/Screenshot_20261205_225249_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225249_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225310_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225310_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225326_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225326_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225346_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225346_AuraSMS.jpg) |
+| [<img src="Screenshots/Screenshot_20261205_225359_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225359_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225418_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225418_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225430_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225430_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225450_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225450_AuraSMS.jpg) |
+| [<img src="Screenshots/Screenshot_20261205_225502_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225502_AuraSMS.jpg) | [<img src="Screenshots/Screenshot_20261205_225555_AuraSMS.jpg" width="170" alt="AuraSMS">](Screenshots/Screenshot_20261205_225555_AuraSMS.jpg) | | |
 
 ## Free — for everyone, forever
 
@@ -22,7 +33,7 @@ Everything needed for everyday texting is free and stays free:
 - Full English + Greek interface
 - Export conversations, and plain backups you own
 
-## AuraSMS Pro — 4.99 One time 
+## AuraSMS Pro — €4.99, one time
 
 The deep stuff — no subscription, no account, your key works offline:
 
